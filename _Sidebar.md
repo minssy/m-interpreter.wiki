@@ -1,4 +1,4 @@
 * [Home](https://github.com/minssy/m-interpreter/wiki)
 * [Type](https://github.com/minssy/m-interpreter/wiki/Type)
-* Variable
+* [Variable](https://github.com/minssy/m-interpreter/wiki/Variables)
 * Function
