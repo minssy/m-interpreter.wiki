@@ -1,6 +1,12 @@
 * Numbers
-1. int
-2. double
-3. datetime
+  * int
+  * double
+  * datetime
+***
 * Characters
-1. string
+  * string `aaa`
+***
+* Etc.
+  * boolean keyword
+    * `true` : 1.0 (double type)
+    * `false` : 0.0 (double type)
