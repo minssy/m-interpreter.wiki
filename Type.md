@@ -2,7 +2,6 @@
   * int
   * double
   * datetime
-***
 * Characters
   * string `aaa`
 ***
@@ -18,3 +17,10 @@
       * int timespans = 1hour 10minutes (사용불가)
       * int timespans = 1hour + 10minutes (사용가능)=> timespans의 값: 4200 (초)
       * int timespans = 70minutes (사용가능) => timespans의 값: 4200 (초)
+  * get datetime 
+    * system 객체 이용
+      * system.now : 현재 시간 값을 반환.
+      * system.today : 금일 0시(UTC기준)에 대한 시간 값을 반환.
+    * 예제
+      * datetime startDate = system.today + 8hours
+      * datetime endTime = startDate + 5days + 9hours
