@@ -71,7 +71,7 @@
 
 * Vector (벡터, 가변배열)
   - 현재 double, int, string형 변수를 벡터로 선언할 수 있음
-    * 선언형식: vector<type> name
+    * 선언형식: `vector<type> name`
   - 내부함수
     * 벡터명.size() : 배열의 크기값(int type)을 반환
     * 벡터명.find(search_value, start_index, search_range) : 벡터안에서 특정 값이 존재하는 인덱스(int type) 값을 반환
