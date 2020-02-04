@@ -1,6 +1,6 @@
 * Variable (변수)
 * Array (배열, 고정크기)
-* Vector (벡터, 가변배열)
+* ArrayList (가변크기배열)
 
 ***
 
@@ -69,14 +69,20 @@
 
 ***
 
-* Vector (벡터, 가변배열)
+* ArrayList (가변크기배열)
   - 현재 double, int, string형 변수를 벡터로 선언할 수 있음
     * 선언형식: `vector<type> name`
   - 내부함수
-    * `벡터명.size()` : 배열의 크기값(int type)을 반환
-    * `벡터명.indexOf(search_value, start_index, search_range)` : 벡터안에서 특정 값이 존재하는 인덱스(int type) 값을 반환
-      * search_value는 벡터의 타입과 일치해야 되며, start_index는 벡터에서 검색을 시작할 인덱스(위치)로 int type임.
+    * `arrayList_name.size()` : 배열의 크기값(int type)을 반환
+    * `arrayList_name.indexOf(search_value, start_index, search_range)` : arrayList에서 특정 값이 존재하는 인덱스(int type) 값을 반환
+      * search_value는 벡터의 타입과 일치해야 되며, start_index는 arrayList에서 검색을 시작할 인덱스(위치)로 int type임.
       * start_index 및 search_range는 생략가능하며, 생략할 경우, 처음(0번 인덱스)부터 끝까지 검색함.
       * 찾을 수 없을 경우, -1을 반환
-    * '벡터명.push(T)' : 벡터의 끝에 변수를 추가
-    * '벡터명.pop()' : 벡터의 마지막요소를 삭제
+    * 'arrayList_name.add(T, num_items)' : 벡터의 끝에 변수를 추가
+      * num_items을 생략할 경우, 1임.
+    * 'arrayList_name.insert(T, idx, num_items)' : 지정된 index에 변수를 추가
+      * num_items을 생략할 경우, 1임.
+    * 'arrayList_name.remove(idx, num_items)' : 지정된 index의 요소를 삭제
+      * num_items을 생략할 경우, 1임.
+    * 'arrayList_name.clear()' : 모든 요소를 삭제함.
+
